@@ -52,5 +52,5 @@ Ferramenta baseada em LLMs para criação automatizada de documentação comerci
 
 
 * **LinkedIn:** [linkedin.com/in/leonardo-baptista-244653249/](https://www.linkedin.com/in/leonardo-baptista-244653249/)
-* **E-mail:** contato.LeonardoBaptista.dev@gmail.com
+* **E-mail:** leonardoBaptista.dev@gmail.com
 * **Portfólio de Artigos:** [Medium](https://medium.com/@LeonardoBaptista-dev)
