@@ -18,7 +18,7 @@ cada projeto pelo problema do negócio e só depois escolho a ferramenta.
 
 ## Agora
 
-- **Desenvolvedor de IA na Sucesso em Vendas** (desde 2024). Plataformas de inteligência comercial com IA:
+- **Desenvolvedor de IA para a Sucesso em Vendas** (desde 2024), como prestador de serviços. Plataformas de inteligência comercial com IA:
   coaching de vendas web e mobile, assessment para seleção de vendedores, geração de metodologias com IA
   generativa, agentes SDR no WhatsApp, plataformas de gestão e treinamento comercial, dashboards e automações.
   Os repositórios são privados da organização.
@@ -74,7 +74,7 @@ writing code I spent fifteen years in integrative health care and ten years runn
 I founded. I taught myself to program and started college at 36, so I begin every project with the business
 problem and only then pick the tool.
 
-- **AI Developer at Sucesso em Vendas** (since 2024): sales intelligence platforms with AI, including sales
+- **AI Developer for Sucesso em Vendas** (since 2024), as a contractor: sales intelligence platforms with AI, including sales
   coaching on web and mobile, assessments for hiring salespeople, AI-generated sales methodologies, WhatsApp
   SDR agents, management and training platforms, dashboards and automations. The code is private to the company.
 - **CertPhyto**, my main project: IoT monitoring and certification of medicinal plant storage, with an
