@@ -32,7 +32,6 @@ cada projeto pelo problema do negócio e só depois escolho a ferramenta.
 |---|---|---|
 | [CertPhyto](https://www.certphyto.com) | IoT e IA para certificar o armazenamento de fitoterápicos | FastAPI, Next.js, PostgreSQL, Tuya IoT, Gemini, Docker |
 | GestãoLeve | ERP SaaS para micro e pequenas empresas, com nota fiscal automática | Python, TypeScript, PostgreSQL, Docker |
-| AgentFlow | Plataforma multiagente de vendas no WhatsApp | FastAPI, PostgreSQL, Evolution API, Gemini, WebSocket |
 | Cashfy | Inteligência comercial para representantes: cotação, contratos e auditoria de pedidos | Next.js, FastAPI, PostgreSQL |
 | IAmSurfer | Rede social para surfistas, web e app iOS/Android | Flask, PostgreSQL, Expo, React Native |
 | Cryptobot | Bot de trading com filtro de regime e gestão de risco | Python |
@@ -81,7 +80,7 @@ problem and only then pick the tool.
 - **CertPhyto**, my main project: IoT monitoring and certification of medicinal plant storage, with an
   AI-written report and a verifiable certificate. It was my final thesis, graded 9.5 out of 10, and it runs
   in production at [certphyto.com](https://www.certphyto.com).
-- Other projects: a SaaS ERP for small businesses, a multi-agent sales platform on WhatsApp, a sales
+- Other projects: a SaaS ERP for small businesses, a sales
   intelligence tool for sales representatives, a surfing social network with a mobile app and a trading bot.
 - Research on machine learning for herbal medicine stability, and volunteer workshops on AI for teachers
   and on digital presence for small business owners.
