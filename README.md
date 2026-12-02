@@ -5,6 +5,7 @@ Tecnólogo em Análise e Desenvolvimento de Sistemas pelo IFPR (2026)</p>
 
 <p>
   <a href="https://leonardobaptista-dev.github.io/website/">Site</a> ·
+  <a href="https://leonardobaptista-dev.github.io/lb-tecnologia/">LB Tecnologia</a> ·
   <a href="https://www.linkedin.com/in/leonardo-baptista-244653249/">LinkedIn</a> ·
   <a href="mailto:leonardobaptista.dev@gmail.com">E-mail</a> ·
   <a href="https://medium.com/@LeonardoBaptista-dev">Medium</a> ·
@@ -33,7 +34,9 @@ cada projeto pelo problema do negócio e só depois escolho a ferramenta.
 | [CertPhyto](https://www.certphyto.com) | IoT e IA para certificar o armazenamento de fitoterápicos | FastAPI, Next.js, PostgreSQL, Tuya IoT, Gemini, Docker |
 | GestãoLeve | ERP SaaS para micro e pequenas empresas, com nota fiscal automática | Python, TypeScript, PostgreSQL, Docker |
 | Cashfy | Inteligência comercial para representantes: cotação, contratos e auditoria de pedidos | Next.js, FastAPI, PostgreSQL |
+| IAmRunner | Rede social para corredores, web e app iOS/Android, com corrida gravada por GPS | Flask, PostgreSQL, Expo, React Native |
 | IAmSurfer | Rede social para surfistas, web e app iOS/Android | Flask, PostgreSQL, Expo, React Native |
+| Plantê | Escola online e gestão de atendimentos corporativos de qualidade de vida, para cliente | Next.js, FastAPI, Flask, PostgreSQL, Gemini |
 | Cryptobot | Bot de trading com filtro de regime e gestão de risco | Python |
 | [Site pessoal](https://github.com/LeonardoBaptista-dev/website) | Portfólio bilíngue, estático | HTML, CSS, JavaScript |
 | [Naturo Lab](https://github.com/LeonardoBaptista-dev/Naturo_lab) | Gestão de pacientes com área do profissional, do cliente e chat | Django, SQL |
@@ -80,8 +83,9 @@ problem and only then pick the tool.
 - **CertPhyto**, my main project: IoT monitoring and certification of medicinal plant storage, with an
   AI-written report and a verifiable certificate. It was my final thesis, graded 9.5 out of 10, and it runs
   in production at [certphyto.com](https://www.certphyto.com).
+- My company, [LB Tecnologia](https://leonardobaptista-dev.github.io/lb-tecnologia/), builds software, apps and systems.
 - Other projects: a SaaS ERP for small businesses, a sales
-  intelligence tool for sales representatives, a surfing social network with a mobile app and a trading bot.
+  intelligence tool for sales representatives, social networks with mobile apps for surfers and runners, an online school and a workplace wellbeing platform and a trading bot.
 - Research on machine learning for herbal medicine stability, and volunteer workshops on AI for teachers
   and on digital presence for small business owners.
 
