@@ -36,6 +36,7 @@ cada projeto pelo problema do negócio e só depois escolho a ferramenta.
 | Cashfy | Inteligência comercial para representantes: cotação, contratos e auditoria de pedidos | Next.js, FastAPI, PostgreSQL |
 | IAmRunner | Rede social para corredores, web e app iOS/Android, com corrida gravada por GPS | Flask, PostgreSQL, Expo, React Native |
 | IAmSurfer | Rede social para surfistas, web e app iOS/Android | Flask, PostgreSQL, Expo, React Native |
+| [myapê](https://myape.com.br) | Inteligência imobiliária para a Casagrande Imóveis: responsável técnico, publicação e skills para o cliente evoluir com IA | Next.js, FastAPI, PostgreSQL |
 | Plantê | Escola online e gestão de atendimentos corporativos de qualidade de vida, para cliente | Next.js, FastAPI, Flask, PostgreSQL, Gemini |
 | Cryptobot | Bot de trading com filtro de regime e gestão de risco | Python |
 | [Site pessoal](https://github.com/LeonardoBaptista-dev/website) | Portfólio bilíngue, estático | HTML, CSS, JavaScript |
